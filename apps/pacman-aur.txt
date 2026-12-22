@@ -4,11 +4,11 @@ aur-auto-vote-git
 avr-gcc-85
 bash-pipes
 c-lolcat
+claude-desktop
 droidcam
 elm-bin
 fasttext
-gallery-dl
-gnome-shell-extension-clipboard-indicator
+gnome-shell-extension-clipboard-indicator-latest
 hunspell-fr
 ibus-mozc
 itgmania-bin

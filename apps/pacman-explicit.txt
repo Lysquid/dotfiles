@@ -24,6 +24,7 @@ discord
 docker
 docker-buildx
 docker-compose
+dotnet-runtime-10.0
 dust
 evince
 fastfetch
@@ -36,12 +37,14 @@ flatpak
 foliate
 fortune-mod
 fzf
+gallery-dl
 gcc
 gcolor3
 gdm
 gimp
 git
 git-delta
+github-cli
 gnome-backgrounds
 gnome-calculator
 gnome-calendar
